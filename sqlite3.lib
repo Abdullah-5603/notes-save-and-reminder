@@ -1,0 +1,364 @@
+!<arch>
+/               1474551815              0       13516     `
+�j"lLm�n�n�oRoRo�o�p:p:p�p�qqq�q�rrrxrxr�r�sVsVs�s�t4t4t�t�uuu�u�vvv~v~v�v�w\w\w�w�x<x<x�x�y"y"y�y�zzzpzpz�z�{N{N{�{�|0|0|�|�}}}�}�}�}�~f~f~�~�JJ���2�2���������������������j�j�����L�L�����.�.���������������������b�b�����D�D�����*�*���������������b�b�P�P�������������<�<�*�*���������������h�h�����F�F�����"�"�������v�v�����b�b�����F�F����� � ���������h�h�����J�J�����6�6�������~�~�����j�j�����H�H�����,�,���������������`�`�����<�<���������������n�n�����D�D�����$�$�������r�r���������J�J�"�"���������p�p���������J�J�,�,�������~�~�����X�X�����6�6����� � �����������`�`�����v�v�P�P�����2�2���������������l�l�����R�R�����8�8����� � ���������������h�h�����@�@�����*�*�������l�l�����D�D�����$�$�������l�l�����F�F�����2�2¦¦��ÌÌ�����n�n�����F�Fżż�,�,ƜƜ�
+�
+�|�|�����Z�Z�����<�<ɮɮ��ʌʌ�����j�j�����T�T�����6�6ͪͪ��ΎΎ�����h�h�����N�Nмм�*�*њњ��҈҈�����r�r�����P�P�����B�Bպպ�*�*֤֤��זז��__IMPORT_DESCRIPTOR_sqlite3__NULL_IMPORT_DESCRIPTORsqlite3_NULL_THUNK_DATA__imp_sqlite3_aggregate_contextsqlite3_aggregate_context__imp_sqlite3_aggregate_countsqlite3_aggregate_count__imp_sqlite3_auto_extensionsqlite3_auto_extension__imp_sqlite3_backup_finishsqlite3_backup_finish__imp_sqlite3_backup_initsqlite3_backup_init__imp_sqlite3_backup_pagecountsqlite3_backup_pagecount__imp_sqlite3_backup_remainingsqlite3_backup_remaining__imp_sqlite3_backup_stepsqlite3_backup_step__imp_sqlite3_bind_blobsqlite3_bind_blob__imp_sqlite3_bind_blob64sqlite3_bind_blob64__imp_sqlite3_bind_doublesqlite3_bind_double__imp_sqlite3_bind_intsqlite3_bind_int__imp_sqlite3_bind_int64sqlite3_bind_int64__imp_sqlite3_bind_nullsqlite3_bind_null__imp_sqlite3_bind_parameter_countsqlite3_bind_parameter_count__imp_sqlite3_bind_parameter_indexsqlite3_bind_parameter_index__imp_sqlite3_bind_parameter_namesqlite3_bind_parameter_name__imp_sqlite3_bind_textsqlite3_bind_text__imp_sqlite3_bind_text16sqlite3_bind_text16__imp_sqlite3_bind_text64sqlite3_bind_text64__imp_sqlite3_bind_valuesqlite3_bind_value__imp_sqlite3_bind_zeroblobsqlite3_bind_zeroblob__imp_sqlite3_bind_zeroblob64sqlite3_bind_zeroblob64__imp_sqlite3_blob_bytessqlite3_blob_bytes__imp_sqlite3_blob_closesqlite3_blob_close__imp_sqlite3_blob_opensqlite3_blob_open__imp_sqlite3_blob_readsqlite3_blob_read__imp_sqlite3_blob_reopensqlite3_blob_reopen__imp_sqlite3_blob_writesqlite3_blob_write__imp_sqlite3_busy_handlersqlite3_busy_handler__imp_sqlite3_busy_timeoutsqlite3_busy_timeout__imp_sqlite3_cancel_auto_extensionsqlite3_cancel_auto_extension__imp_sqlite3_changessqlite3_changes__imp_sqlite3_clear_bindingssqlite3_clear_bindings__imp_sqlite3_closesqlite3_close__imp_sqlite3_close_v2sqlite3_close_v2__imp_sqlite3_collation_neededsqlite3_collation_needed__imp_sqlite3_collation_needed16sqlite3_collation_needed16__imp_sqlite3_column_blobsqlite3_column_blob__imp_sqlite3_column_bytessqlite3_column_bytes__imp_sqlite3_column_bytes16sqlite3_column_bytes16__imp_sqlite3_column_countsqlite3_column_count__imp_sqlite3_column_database_namesqlite3_column_database_name__imp_sqlite3_column_database_name16sqlite3_column_database_name16__imp_sqlite3_column_decltypesqlite3_column_decltype__imp_sqlite3_column_decltype16sqlite3_column_decltype16__imp_sqlite3_column_doublesqlite3_column_double__imp_sqlite3_column_intsqlite3_column_int__imp_sqlite3_column_int64sqlite3_column_int64__imp_sqlite3_column_namesqlite3_column_name__imp_sqlite3_column_name16sqlite3_column_name16__imp_sqlite3_column_origin_namesqlite3_column_origin_name__imp_sqlite3_column_origin_name16sqlite3_column_origin_name16__imp_sqlite3_column_table_namesqlite3_column_table_name__imp_sqlite3_column_table_name16sqlite3_column_table_name16__imp_sqlite3_column_textsqlite3_column_text__imp_sqlite3_column_text16sqlite3_column_text16__imp_sqlite3_column_typesqlite3_column_type__imp_sqlite3_column_valuesqlite3_column_value__imp_sqlite3_commit_hooksqlite3_commit_hook__imp_sqlite3_compileoption_getsqlite3_compileoption_get__imp_sqlite3_compileoption_usedsqlite3_compileoption_used__imp_sqlite3_completesqlite3_complete__imp_sqlite3_complete16sqlite3_complete16__imp_sqlite3_configsqlite3_config__imp_sqlite3_context_db_handlesqlite3_context_db_handle__imp_sqlite3_create_collationsqlite3_create_collation__imp_sqlite3_create_collation_v2sqlite3_create_collation_v2__imp_sqlite3_create_collation16sqlite3_create_collation16__imp_sqlite3_create_functionsqlite3_create_function__imp_sqlite3_create_function_v2sqlite3_create_function_v2__imp_sqlite3_create_function16sqlite3_create_function16__imp_sqlite3_create_modulesqlite3_create_module__imp_sqlite3_create_module_v2sqlite3_create_module_v2__imp_sqlite3_data_countsqlite3_data_count__imp_sqlite3_data_directorysqlite3_data_directory__imp_sqlite3_db_cacheflushsqlite3_db_cacheflush__imp_sqlite3_db_configsqlite3_db_config__imp_sqlite3_db_filenamesqlite3_db_filename__imp_sqlite3_db_handlesqlite3_db_handle__imp_sqlite3_db_mutexsqlite3_db_mutex__imp_sqlite3_db_readonlysqlite3_db_readonly__imp_sqlite3_db_release_memorysqlite3_db_release_memory__imp_sqlite3_db_statussqlite3_db_status__imp_sqlite3_declare_vtabsqlite3_declare_vtab__imp_sqlite3_enable_load_extensionsqlite3_enable_load_extension__imp_sqlite3_enable_shared_cachesqlite3_enable_shared_cache__imp_sqlite3_errcodesqlite3_errcode__imp_sqlite3_errmsgsqlite3_errmsg__imp_sqlite3_errmsg16sqlite3_errmsg16__imp_sqlite3_errstrsqlite3_errstr__imp_sqlite3_execsqlite3_exec__imp_sqlite3_expanded_sqlsqlite3_expanded_sql__imp_sqlite3_expiredsqlite3_expired__imp_sqlite3_extended_errcodesqlite3_extended_errcode__imp_sqlite3_extended_result_codessqlite3_extended_result_codes__imp_sqlite3_file_controlsqlite3_file_control__imp_sqlite3_finalizesqlite3_finalize__imp_sqlite3_freesqlite3_free__imp_sqlite3_free_tablesqlite3_free_table__imp_sqlite3_fts5_may_be_corruptsqlite3_fts5_may_be_corrupt__imp_sqlite3_get_autocommitsqlite3_get_autocommit__imp_sqlite3_get_auxdatasqlite3_get_auxdata__imp_sqlite3_get_tablesqlite3_get_table__imp_sqlite3_global_recoversqlite3_global_recover__imp_sqlite3_initializesqlite3_initialize__imp_sqlite3_interruptsqlite3_interrupt__imp_sqlite3_last_insert_rowidsqlite3_last_insert_rowid__imp_sqlite3_libversionsqlite3_libversion__imp_sqlite3_libversion_numbersqlite3_libversion_number__imp_sqlite3_limitsqlite3_limit__imp_sqlite3_load_extensionsqlite3_load_extension__imp_sqlite3_logsqlite3_log__imp_sqlite3_mallocsqlite3_malloc__imp_sqlite3_malloc64sqlite3_malloc64__imp_sqlite3_memory_alarmsqlite3_memory_alarm__imp_sqlite3_memory_highwatersqlite3_memory_highwater__imp_sqlite3_memory_usedsqlite3_memory_used__imp_sqlite3_mprintfsqlite3_mprintf__imp_sqlite3_msizesqlite3_msize__imp_sqlite3_mutex_allocsqlite3_mutex_alloc__imp_sqlite3_mutex_entersqlite3_mutex_enter__imp_sqlite3_mutex_freesqlite3_mutex_free__imp_sqlite3_mutex_leavesqlite3_mutex_leave__imp_sqlite3_mutex_trysqlite3_mutex_try__imp_sqlite3_next_stmtsqlite3_next_stmt__imp_sqlite3_opensqlite3_open__imp_sqlite3_open_v2sqlite3_open_v2__imp_sqlite3_open16sqlite3_open16__imp_sqlite3_os_endsqlite3_os_end__imp_sqlite3_os_initsqlite3_os_init__imp_sqlite3_overload_functionsqlite3_overload_function__imp_sqlite3_preparesqlite3_prepare__imp_sqlite3_prepare_v2sqlite3_prepare_v2__imp_sqlite3_prepare16sqlite3_prepare16__imp_sqlite3_prepare16_v2sqlite3_prepare16_v2__imp_sqlite3_profilesqlite3_profile__imp_sqlite3_progress_handlersqlite3_progress_handler__imp_sqlite3_randomnesssqlite3_randomness__imp_sqlite3_reallocsqlite3_realloc__imp_sqlite3_realloc64sqlite3_realloc64__imp_sqlite3_release_memorysqlite3_release_memory__imp_sqlite3_resetsqlite3_reset__imp_sqlite3_reset_auto_extensionsqlite3_reset_auto_extension__imp_sqlite3_result_blobsqlite3_result_blob__imp_sqlite3_result_blob64sqlite3_result_blob64__imp_sqlite3_result_doublesqlite3_result_double__imp_sqlite3_result_errorsqlite3_result_error__imp_sqlite3_result_error_codesqlite3_result_error_code__imp_sqlite3_result_error_nomemsqlite3_result_error_nomem__imp_sqlite3_result_error_toobigsqlite3_result_error_toobig__imp_sqlite3_result_error16sqlite3_result_error16__imp_sqlite3_result_intsqlite3_result_int__imp_sqlite3_result_int64sqlite3_result_int64__imp_sqlite3_result_nullsqlite3_result_null__imp_sqlite3_result_subtypesqlite3_result_subtype__imp_sqlite3_result_textsqlite3_result_text__imp_sqlite3_result_text16sqlite3_result_text16__imp_sqlite3_result_text16besqlite3_result_text16be__imp_sqlite3_result_text16lesqlite3_result_text16le__imp_sqlite3_result_text64sqlite3_result_text64__imp_sqlite3_result_valuesqlite3_result_value__imp_sqlite3_result_zeroblobsqlite3_result_zeroblob__imp_sqlite3_result_zeroblob64sqlite3_result_zeroblob64__imp_sqlite3_rollback_hooksqlite3_rollback_hook__imp_sqlite3_rtree_geometry_callbacksqlite3_rtree_geometry_callback__imp_sqlite3_rtree_query_callbacksqlite3_rtree_query_callback__imp_sqlite3_set_authorizersqlite3_set_authorizer__imp_sqlite3_set_auxdatasqlite3_set_auxdata__imp_sqlite3_shutdownsqlite3_shutdown__imp_sqlite3_sleepsqlite3_sleep__imp_sqlite3_snprintfsqlite3_snprintf__imp_sqlite3_soft_heap_limitsqlite3_soft_heap_limit__imp_sqlite3_soft_heap_limit64sqlite3_soft_heap_limit64__imp_sqlite3_sourceidsqlite3_sourceid__imp_sqlite3_sqlsqlite3_sql__imp_sqlite3_statussqlite3_status__imp_sqlite3_status64sqlite3_status64__imp_sqlite3_stepsqlite3_step__imp_sqlite3_stmt_busysqlite3_stmt_busy__imp_sqlite3_stmt_readonlysqlite3_stmt_readonly__imp_sqlite3_stmt_statussqlite3_stmt_status__imp_sqlite3_strglobsqlite3_strglob__imp_sqlite3_stricmpsqlite3_stricmp__imp_sqlite3_strlikesqlite3_strlike__imp_sqlite3_strnicmpsqlite3_strnicmp__imp_sqlite3_system_errnosqlite3_system_errno__imp_sqlite3_table_column_metadatasqlite3_table_column_metadata__imp_sqlite3_temp_directorysqlite3_temp_directory__imp_sqlite3_test_controlsqlite3_test_control__imp_sqlite3_thread_cleanupsqlite3_thread_cleanup__imp_sqlite3_threadsafesqlite3_threadsafe__imp_sqlite3_total_changessqlite3_total_changes__imp_sqlite3_tracesqlite3_trace__imp_sqlite3_trace_v2sqlite3_trace_v2__imp_sqlite3_transfer_bindingssqlite3_transfer_bindings__imp_sqlite3_update_hooksqlite3_update_hook__imp_sqlite3_uri_booleansqlite3_uri_boolean__imp_sqlite3_uri_int64sqlite3_uri_int64__imp_sqlite3_uri_parametersqlite3_uri_parameter__imp_sqlite3_user_datasqlite3_user_data__imp_sqlite3_value_blobsqlite3_value_blob__imp_sqlite3_value_bytessqlite3_value_bytes__imp_sqlite3_value_bytes16sqlite3_value_bytes16__imp_sqlite3_value_doublesqlite3_value_double__imp_sqlite3_value_dupsqlite3_value_dup__imp_sqlite3_value_freesqlite3_value_free__imp_sqlite3_value_intsqlite3_value_int__imp_sqlite3_value_int64sqlite3_value_int64__imp_sqlite3_value_numeric_typesqlite3_value_numeric_type__imp_sqlite3_value_subtypesqlite3_value_subtype__imp_sqlite3_value_textsqlite3_value_text__imp_sqlite3_value_text16sqlite3_value_text16__imp_sqlite3_value_text16besqlite3_value_text16be__imp_sqlite3_value_text16lesqlite3_value_text16le__imp_sqlite3_value_typesqlite3_value_type__imp_sqlite3_versionsqlite3_version__imp_sqlite3_vfs_findsqlite3_vfs_find__imp_sqlite3_vfs_registersqlite3_vfs_register__imp_sqlite3_vfs_unregistersqlite3_vfs_unregister__imp_sqlite3_vmprintfsqlite3_vmprintf__imp_sqlite3_vsnprintfsqlite3_vsnprintf__imp_sqlite3_vtab_configsqlite3_vtab_config__imp_sqlite3_vtab_on_conflictsqlite3_vtab_on_conflict__imp_sqlite3_wal_autocheckpointsqlite3_wal_autocheckpoint__imp_sqlite3_wal_checkpointsqlite3_wal_checkpoint__imp_sqlite3_wal_checkpoint_v2sqlite3_wal_checkpoint_v2__imp_sqlite3_wal_hooksqlite3_wal_hook__imp_sqlite3_win32_is_ntsqlite3_win32_is_nt__imp_sqlite3_win32_mbcs_to_utf8sqlite3_win32_mbcs_to_utf8__imp_sqlite3_win32_mbcs_to_utf8_v2sqlite3_win32_mbcs_to_utf8_v2__imp_sqlite3_win32_set_directorysqlite3_win32_set_directory__imp_sqlite3_win32_sleepsqlite3_win32_sleep__imp_sqlite3_win32_unicode_to_utf8sqlite3_win32_unicode_to_utf8__imp_sqlite3_win32_utf8_to_mbcssqlite3_win32_utf8_to_mbcs__imp_sqlite3_win32_utf8_to_mbcs_v2sqlite3_win32_utf8_to_mbcs_v2__imp_sqlite3_win32_utf8_to_unicodesqlite3_win32_utf8_to_unicode__imp_sqlite3_win32_write_debugsqlite3_win32_write_debug/               1474551815              0       13526     `
+�"jLl�m�nRo�o:p�pq�qrxr�rVs�s4t�tu�uv~v�v\w�w<x�x"y�yzpz�zN{�{0|�|}�}�}f~�~J�2����������j�܃L���.�����������b�҈D���*�������b�P�،ȍ��<�*��������h�֑F���"����v��b�ڕF��� �����h�ԘJ�ę6����~���j�ڜH���,��������`�Ԡ<��������n�ڣD���$����r����J�"�����p���ܩJ�,����~��X�̭6��� �����`�رv�P���2��������l��R�Ķ8��� ��������h�Һ@���*����l�ڽD���$����l���F���2��������n���F���,���
+�|���Z���<��������j���T���6��������h���N���*��������r���P���B���*��������	
+
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFHGIKJLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~������������������������������������������������������������������������������������������������������������������	
+
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFHGIKJLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~������������������������������������������������������������������������������������������������������������������__IMPORT_DESCRIPTOR_sqlite3__NULL_IMPORT_DESCRIPTOR__imp_sqlite3_aggregate_context__imp_sqlite3_aggregate_count__imp_sqlite3_auto_extension__imp_sqlite3_backup_finish__imp_sqlite3_backup_init__imp_sqlite3_backup_pagecount__imp_sqlite3_backup_remaining__imp_sqlite3_backup_step__imp_sqlite3_bind_blob__imp_sqlite3_bind_blob64__imp_sqlite3_bind_double__imp_sqlite3_bind_int__imp_sqlite3_bind_int64__imp_sqlite3_bind_null__imp_sqlite3_bind_parameter_count__imp_sqlite3_bind_parameter_index__imp_sqlite3_bind_parameter_name__imp_sqlite3_bind_text__imp_sqlite3_bind_text16__imp_sqlite3_bind_text64__imp_sqlite3_bind_value__imp_sqlite3_bind_zeroblob__imp_sqlite3_bind_zeroblob64__imp_sqlite3_blob_bytes__imp_sqlite3_blob_close__imp_sqlite3_blob_open__imp_sqlite3_blob_read__imp_sqlite3_blob_reopen__imp_sqlite3_blob_write__imp_sqlite3_busy_handler__imp_sqlite3_busy_timeout__imp_sqlite3_cancel_auto_extension__imp_sqlite3_changes__imp_sqlite3_clear_bindings__imp_sqlite3_close__imp_sqlite3_close_v2__imp_sqlite3_collation_needed__imp_sqlite3_collation_needed16__imp_sqlite3_column_blob__imp_sqlite3_column_bytes__imp_sqlite3_column_bytes16__imp_sqlite3_column_count__imp_sqlite3_column_database_name__imp_sqlite3_column_database_name16__imp_sqlite3_column_decltype__imp_sqlite3_column_decltype16__imp_sqlite3_column_double__imp_sqlite3_column_int__imp_sqlite3_column_int64__imp_sqlite3_column_name__imp_sqlite3_column_name16__imp_sqlite3_column_origin_name__imp_sqlite3_column_origin_name16__imp_sqlite3_column_table_name__imp_sqlite3_column_table_name16__imp_sqlite3_column_text__imp_sqlite3_column_text16__imp_sqlite3_column_type__imp_sqlite3_column_value__imp_sqlite3_commit_hook__imp_sqlite3_compileoption_get__imp_sqlite3_compileoption_used__imp_sqlite3_complete__imp_sqlite3_complete16__imp_sqlite3_config__imp_sqlite3_context_db_handle__imp_sqlite3_create_collation__imp_sqlite3_create_collation16__imp_sqlite3_create_collation_v2__imp_sqlite3_create_function__imp_sqlite3_create_function16__imp_sqlite3_create_function_v2__imp_sqlite3_create_module__imp_sqlite3_create_module_v2__imp_sqlite3_data_count__imp_sqlite3_data_directory__imp_sqlite3_db_cacheflush__imp_sqlite3_db_config__imp_sqlite3_db_filename__imp_sqlite3_db_handle__imp_sqlite3_db_mutex__imp_sqlite3_db_readonly__imp_sqlite3_db_release_memory__imp_sqlite3_db_status__imp_sqlite3_declare_vtab__imp_sqlite3_enable_load_extension__imp_sqlite3_enable_shared_cache__imp_sqlite3_errcode__imp_sqlite3_errmsg__imp_sqlite3_errmsg16__imp_sqlite3_errstr__imp_sqlite3_exec__imp_sqlite3_expanded_sql__imp_sqlite3_expired__imp_sqlite3_extended_errcode__imp_sqlite3_extended_result_codes__imp_sqlite3_file_control__imp_sqlite3_finalize__imp_sqlite3_free__imp_sqlite3_free_table__imp_sqlite3_fts5_may_be_corrupt__imp_sqlite3_get_autocommit__imp_sqlite3_get_auxdata__imp_sqlite3_get_table__imp_sqlite3_global_recover__imp_sqlite3_initialize__imp_sqlite3_interrupt__imp_sqlite3_last_insert_rowid__imp_sqlite3_libversion__imp_sqlite3_libversion_number__imp_sqlite3_limit__imp_sqlite3_load_extension__imp_sqlite3_log__imp_sqlite3_malloc__imp_sqlite3_malloc64__imp_sqlite3_memory_alarm__imp_sqlite3_memory_highwater__imp_sqlite3_memory_used__imp_sqlite3_mprintf__imp_sqlite3_msize__imp_sqlite3_mutex_alloc__imp_sqlite3_mutex_enter__imp_sqlite3_mutex_free__imp_sqlite3_mutex_leave__imp_sqlite3_mutex_try__imp_sqlite3_next_stmt__imp_sqlite3_open__imp_sqlite3_open16__imp_sqlite3_open_v2__imp_sqlite3_os_end__imp_sqlite3_os_init__imp_sqlite3_overload_function__imp_sqlite3_prepare__imp_sqlite3_prepare16__imp_sqlite3_prepare16_v2__imp_sqlite3_prepare_v2__imp_sqlite3_profile__imp_sqlite3_progress_handler__imp_sqlite3_randomness__imp_sqlite3_realloc__imp_sqlite3_realloc64__imp_sqlite3_release_memory__imp_sqlite3_reset__imp_sqlite3_reset_auto_extension__imp_sqlite3_result_blob__imp_sqlite3_result_blob64__imp_sqlite3_result_double__imp_sqlite3_result_error__imp_sqlite3_result_error16__imp_sqlite3_result_error_code__imp_sqlite3_result_error_nomem__imp_sqlite3_result_error_toobig__imp_sqlite3_result_int__imp_sqlite3_result_int64__imp_sqlite3_result_null__imp_sqlite3_result_subtype__imp_sqlite3_result_text__imp_sqlite3_result_text16__imp_sqlite3_result_text16be__imp_sqlite3_result_text16le__imp_sqlite3_result_text64__imp_sqlite3_result_value__imp_sqlite3_result_zeroblob__imp_sqlite3_result_zeroblob64__imp_sqlite3_rollback_hook__imp_sqlite3_rtree_geometry_callback__imp_sqlite3_rtree_query_callback__imp_sqlite3_set_authorizer__imp_sqlite3_set_auxdata__imp_sqlite3_shutdown__imp_sqlite3_sleep__imp_sqlite3_snprintf__imp_sqlite3_soft_heap_limit__imp_sqlite3_soft_heap_limit64__imp_sqlite3_sourceid__imp_sqlite3_sql__imp_sqlite3_status__imp_sqlite3_status64__imp_sqlite3_step__imp_sqlite3_stmt_busy__imp_sqlite3_stmt_readonly__imp_sqlite3_stmt_status__imp_sqlite3_strglob__imp_sqlite3_stricmp__imp_sqlite3_strlike__imp_sqlite3_strnicmp__imp_sqlite3_system_errno__imp_sqlite3_table_column_metadata__imp_sqlite3_temp_directory__imp_sqlite3_test_control__imp_sqlite3_thread_cleanup__imp_sqlite3_threadsafe__imp_sqlite3_total_changes__imp_sqlite3_trace__imp_sqlite3_trace_v2__imp_sqlite3_transfer_bindings__imp_sqlite3_update_hook__imp_sqlite3_uri_boolean__imp_sqlite3_uri_int64__imp_sqlite3_uri_parameter__imp_sqlite3_user_data__imp_sqlite3_value_blob__imp_sqlite3_value_bytes__imp_sqlite3_value_bytes16__imp_sqlite3_value_double__imp_sqlite3_value_dup__imp_sqlite3_value_free__imp_sqlite3_value_int__imp_sqlite3_value_int64__imp_sqlite3_value_numeric_type__imp_sqlite3_value_subtype__imp_sqlite3_value_text__imp_sqlite3_value_text16__imp_sqlite3_value_text16be__imp_sqlite3_value_text16le__imp_sqlite3_value_type__imp_sqlite3_version__imp_sqlite3_vfs_find__imp_sqlite3_vfs_register__imp_sqlite3_vfs_unregister__imp_sqlite3_vmprintf__imp_sqlite3_vsnprintf__imp_sqlite3_vtab_config__imp_sqlite3_vtab_on_conflict__imp_sqlite3_wal_autocheckpoint__imp_sqlite3_wal_checkpoint__imp_sqlite3_wal_checkpoint_v2__imp_sqlite3_wal_hook__imp_sqlite3_win32_is_nt__imp_sqlite3_win32_mbcs_to_utf8__imp_sqlite3_win32_mbcs_to_utf8_v2__imp_sqlite3_win32_set_directory__imp_sqlite3_win32_sleep__imp_sqlite3_win32_unicode_to_utf8__imp_sqlite3_win32_utf8_to_mbcs__imp_sqlite3_win32_utf8_to_mbcs_v2__imp_sqlite3_win32_utf8_to_unicode__imp_sqlite3_win32_write_debugsqlite3_aggregate_contextsqlite3_aggregate_countsqlite3_auto_extensionsqlite3_backup_finishsqlite3_backup_initsqlite3_backup_pagecountsqlite3_backup_remainingsqlite3_backup_stepsqlite3_bind_blobsqlite3_bind_blob64sqlite3_bind_doublesqlite3_bind_intsqlite3_bind_int64sqlite3_bind_nullsqlite3_bind_parameter_countsqlite3_bind_parameter_indexsqlite3_bind_parameter_namesqlite3_bind_textsqlite3_bind_text16sqlite3_bind_text64sqlite3_bind_valuesqlite3_bind_zeroblobsqlite3_bind_zeroblob64sqlite3_blob_bytessqlite3_blob_closesqlite3_blob_opensqlite3_blob_readsqlite3_blob_reopensqlite3_blob_writesqlite3_busy_handlersqlite3_busy_timeoutsqlite3_cancel_auto_extensionsqlite3_changessqlite3_clear_bindingssqlite3_closesqlite3_close_v2sqlite3_collation_neededsqlite3_collation_needed16sqlite3_column_blobsqlite3_column_bytessqlite3_column_bytes16sqlite3_column_countsqlite3_column_database_namesqlite3_column_database_name16sqlite3_column_decltypesqlite3_column_decltype16sqlite3_column_doublesqlite3_column_intsqlite3_column_int64sqlite3_column_namesqlite3_column_name16sqlite3_column_origin_namesqlite3_column_origin_name16sqlite3_column_table_namesqlite3_column_table_name16sqlite3_column_textsqlite3_column_text16sqlite3_column_typesqlite3_column_valuesqlite3_commit_hooksqlite3_compileoption_getsqlite3_compileoption_usedsqlite3_completesqlite3_complete16sqlite3_configsqlite3_context_db_handlesqlite3_create_collationsqlite3_create_collation16sqlite3_create_collation_v2sqlite3_create_functionsqlite3_create_function16sqlite3_create_function_v2sqlite3_create_modulesqlite3_create_module_v2sqlite3_data_countsqlite3_data_directorysqlite3_db_cacheflushsqlite3_db_configsqlite3_db_filenamesqlite3_db_handlesqlite3_db_mutexsqlite3_db_readonlysqlite3_db_release_memorysqlite3_db_statussqlite3_declare_vtabsqlite3_enable_load_extensionsqlite3_enable_shared_cachesqlite3_errcodesqlite3_errmsgsqlite3_errmsg16sqlite3_errstrsqlite3_execsqlite3_expanded_sqlsqlite3_expiredsqlite3_extended_errcodesqlite3_extended_result_codessqlite3_file_controlsqlite3_finalizesqlite3_freesqlite3_free_tablesqlite3_fts5_may_be_corruptsqlite3_get_autocommitsqlite3_get_auxdatasqlite3_get_tablesqlite3_global_recoversqlite3_initializesqlite3_interruptsqlite3_last_insert_rowidsqlite3_libversionsqlite3_libversion_numbersqlite3_limitsqlite3_load_extensionsqlite3_logsqlite3_mallocsqlite3_malloc64sqlite3_memory_alarmsqlite3_memory_highwatersqlite3_memory_usedsqlite3_mprintfsqlite3_msizesqlite3_mutex_allocsqlite3_mutex_entersqlite3_mutex_freesqlite3_mutex_leavesqlite3_mutex_trysqlite3_next_stmtsqlite3_opensqlite3_open16sqlite3_open_v2sqlite3_os_endsqlite3_os_initsqlite3_overload_functionsqlite3_preparesqlite3_prepare16sqlite3_prepare16_v2sqlite3_prepare_v2sqlite3_profilesqlite3_progress_handlersqlite3_randomnesssqlite3_reallocsqlite3_realloc64sqlite3_release_memorysqlite3_resetsqlite3_reset_auto_extensionsqlite3_result_blobsqlite3_result_blob64sqlite3_result_doublesqlite3_result_errorsqlite3_result_error16sqlite3_result_error_codesqlite3_result_error_nomemsqlite3_result_error_toobigsqlite3_result_intsqlite3_result_int64sqlite3_result_nullsqlite3_result_subtypesqlite3_result_textsqlite3_result_text16sqlite3_result_text16besqlite3_result_text16lesqlite3_result_text64sqlite3_result_valuesqlite3_result_zeroblobsqlite3_result_zeroblob64sqlite3_rollback_hooksqlite3_rtree_geometry_callbacksqlite3_rtree_query_callbacksqlite3_set_authorizersqlite3_set_auxdatasqlite3_shutdownsqlite3_sleepsqlite3_snprintfsqlite3_soft_heap_limitsqlite3_soft_heap_limit64sqlite3_sourceidsqlite3_sqlsqlite3_statussqlite3_status64sqlite3_stepsqlite3_stmt_busysqlite3_stmt_readonlysqlite3_stmt_statussqlite3_strglobsqlite3_stricmpsqlite3_strlikesqlite3_strnicmpsqlite3_system_errnosqlite3_table_column_metadatasqlite3_temp_directorysqlite3_test_controlsqlite3_thread_cleanupsqlite3_threadsafesqlite3_total_changessqlite3_tracesqlite3_trace_v2sqlite3_transfer_bindingssqlite3_update_hooksqlite3_uri_booleansqlite3_uri_int64sqlite3_uri_parametersqlite3_user_datasqlite3_value_blobsqlite3_value_bytessqlite3_value_bytes16sqlite3_value_doublesqlite3_value_dupsqlite3_value_freesqlite3_value_intsqlite3_value_int64sqlite3_value_numeric_typesqlite3_value_subtypesqlite3_value_textsqlite3_value_text16sqlite3_value_text16besqlite3_value_text16lesqlite3_value_typesqlite3_versionsqlite3_vfs_findsqlite3_vfs_registersqlite3_vfs_unregistersqlite3_vmprintfsqlite3_vsnprintfsqlite3_vtab_configsqlite3_vtab_on_conflictsqlite3_wal_autocheckpointsqlite3_wal_checkpointsqlite3_wal_checkpoint_v2sqlite3_wal_hooksqlite3_win32_is_ntsqlite3_win32_mbcs_to_utf8sqlite3_win32_mbcs_to_utf8_v2sqlite3_win32_set_directorysqlite3_win32_sleepsqlite3_win32_unicode_to_utf8sqlite3_win32_utf8_to_mbcssqlite3_win32_utf8_to_mbcs_v2sqlite3_win32_utf8_to_unicodesqlite3_win32_write_debugsqlite3_NULL_THUNK_DATAsqlite3.dll/    1474551815              0       493       `
+d���W.debug$SA�@B.idata$2��@0�.idata$6��@ �	sqlite3.dll'��[Microsoft (R) LINKsqlite3.dll@comp.id�[��.idata$2@�h.idata$6.idata$4@�h.idata$5@�h 9R__IMPORT_DESCRIPTOR_sqlite3__NULL_IMPORT_DESCRIPTORsqlite3_NULL_THUNK_DATA
+sqlite3.dll/    1474551815              0       250       `
+d���W�.debug$SAd@B.idata$3�@0�	sqlite3.dll'��[Microsoft (R) LINK@comp.id�[��__NULL_IMPORT_DESCRIPTORsqlite3.dll/    1474551815              0       286       `
+d���W�.debug$SA�@B.idata$5�@@�.idata$4�@@�	sqlite3.dll'��[Microsoft (R) LINK@comp.id�[��sqlite3_NULL_THUNK_DATAsqlite3.dll/    1474551815              0       58        `
+��d���W&sqlite3_aggregate_contextsqlite3.dllsqlite3.dll/    1474551815              0       56        `
+��d���W$sqlite3_aggregate_countsqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#sqlite3_auto_extensionsqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"sqlite3_backup_finishsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W sqlite3_backup_initsqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%sqlite3_backup_pagecountsqlite3.dll
+sqlite3.dll/    1474551815              0       57        `
+��d���W%sqlite3_backup_remainingsqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W sqlite3_backup_stepsqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���Wsqlite3_bind_blobsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W 	sqlite3_bind_blob64sqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W 
+sqlite3_bind_doublesqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���Wsqlite3_bind_intsqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���Wsqlite3_bind_int64sqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���W
+sqlite3_bind_nullsqlite3.dllsqlite3.dll/    1474551815              0       61        `
+��d���W)sqlite3_bind_parameter_countsqlite3.dll
+sqlite3.dll/    1474551815              0       61        `
+��d���W)sqlite3_bind_parameter_indexsqlite3.dll
+sqlite3.dll/    1474551815              0       60        `
+��d���W(sqlite3_bind_parameter_namesqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���Wsqlite3_bind_textsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W sqlite3_bind_text16sqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W sqlite3_bind_text64sqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���Wsqlite3_bind_valuesqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"sqlite3_bind_zeroblobsqlite3.dllsqlite3.dll/    1474551815              0       56        `
+��d���W$sqlite3_bind_zeroblob64sqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���Wsqlite3_blob_bytessqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���Wsqlite3_blob_closesqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���Wsqlite3_blob_opensqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���Wsqlite3_blob_readsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W sqlite3_blob_reopensqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���Wsqlite3_blob_writesqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!sqlite3_busy_handlersqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!sqlite3_busy_timeoutsqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*sqlite3_cancel_auto_extensionsqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���W sqlite3_changessqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#!sqlite3_clear_bindingssqlite3.dll
+sqlite3.dll/    1474551815              0       46        `
+��d���W"sqlite3_closesqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W#sqlite3_close_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       57        `
+��d���W%$sqlite3_collation_neededsqlite3.dll
+sqlite3.dll/    1474551815              0       59        `
+��d���W'%sqlite3_collation_needed16sqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W &sqlite3_column_blobsqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!'sqlite3_column_bytessqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#(sqlite3_column_bytes16sqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!)sqlite3_column_countsqlite3.dll
+sqlite3.dll/    1474551815              0       61        `
+��d���W)*sqlite3_column_database_namesqlite3.dll
+sqlite3.dll/    1474551815              0       63        `
+��d���W++sqlite3_column_database_name16sqlite3.dll
+sqlite3.dll/    1474551815              0       56        `
+��d���W$,sqlite3_column_decltypesqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&-sqlite3_column_decltype16sqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W".sqlite3_column_doublesqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���W/sqlite3_column_intsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!0sqlite3_column_int64sqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W 1sqlite3_column_namesqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"2sqlite3_column_name16sqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'3sqlite3_column_origin_namesqlite3.dll
+sqlite3.dll/    1474551815              0       61        `
+��d���W)4sqlite3_column_origin_name16sqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&5sqlite3_column_table_namesqlite3.dllsqlite3.dll/    1474551815              0       60        `
+��d���W(6sqlite3_column_table_name16sqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W 7sqlite3_column_textsqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"8sqlite3_column_text16sqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W 9sqlite3_column_typesqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!:sqlite3_column_valuesqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W ;sqlite3_commit_hooksqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&<sqlite3_compileoption_getsqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'=sqlite3_compileoption_usedsqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���W>sqlite3_completesqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���W?sqlite3_complete16sqlite3.dll
+sqlite3.dll/    1474551815              0       47        `
+��d���W@sqlite3_configsqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&Asqlite3_context_db_handlesqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%Bsqlite3_create_collationsqlite3.dll
+sqlite3.dll/    1474551815              0       59        `
+��d���W'Csqlite3_create_collation16sqlite3.dll
+sqlite3.dll/    1474551815              0       60        `
+��d���W(Dsqlite3_create_collation_v2sqlite3.dllsqlite3.dll/    1474551815              0       56        `
+��d���W$Esqlite3_create_functionsqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&Fsqlite3_create_function16sqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'Gsqlite3_create_function_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"Hsqlite3_create_modulesqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%Isqlite3_create_module_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���WJsqlite3_data_countsqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#Ksqlite3_data_directorysqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"Lsqlite3_db_cacheflushsqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���WMsqlite3_db_configsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W Nsqlite3_db_filenamesqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���WOsqlite3_db_handlesqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���WPsqlite3_db_mutexsqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W Qsqlite3_db_readonlysqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&Rsqlite3_db_release_memorysqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���WSsqlite3_db_statussqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!Tsqlite3_declare_vtabsqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*Usqlite3_enable_load_extensionsqlite3.dllsqlite3.dll/    1474551815              0       60        `
+��d���W(Vsqlite3_enable_shared_cachesqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���WWsqlite3_errcodesqlite3.dllsqlite3.dll/    1474551815              0       47        `
+��d���WXsqlite3_errmsgsqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���WYsqlite3_errmsg16sqlite3.dll
+sqlite3.dll/    1474551815              0       47        `
+��d���WZsqlite3_errstrsqlite3.dll
+sqlite3.dll/    1474551815              0       45        `
+��d���W[sqlite3_execsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!\sqlite3_expanded_sqlsqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W]sqlite3_expiredsqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%^sqlite3_extended_errcodesqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*_sqlite3_extended_result_codessqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!`sqlite3_file_controlsqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���Wasqlite3_finalizesqlite3.dll
+sqlite3.dll/    1474551815              0       45        `
+��d���Wbsqlite3_freesqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���Wcsqlite3_free_tablesqlite3.dll
+sqlite3.dll/    1474551815              0       60        `
+��d���W(dsqlite3_fts5_may_be_corruptsqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#esqlite3_get_autocommitsqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W fsqlite3_get_auxdatasqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���Wgsqlite3_get_tablesqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#hsqlite3_global_recoversqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���Wisqlite3_initializesqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���Wjsqlite3_interruptsqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&ksqlite3_last_insert_rowidsqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���Wlsqlite3_libversionsqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&msqlite3_libversion_numbersqlite3.dllsqlite3.dll/    1474551815              0       46        `
+��d���Wnsqlite3_limitsqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#osqlite3_load_extensionsqlite3.dll
+sqlite3.dll/    1474551815              0       44        `
+��d���Wpsqlite3_logsqlite3.dllsqlite3.dll/    1474551815              0       47        `
+��d���Wqsqlite3_mallocsqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���Wrsqlite3_malloc64sqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!ssqlite3_memory_alarmsqlite3.dll
+sqlite3.dll/    1474551815              0       57        `
+��d���W%tsqlite3_memory_highwatersqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W usqlite3_memory_usedsqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���Wvsqlite3_mprintfsqlite3.dllsqlite3.dll/    1474551815              0       46        `
+��d���Wwsqlite3_msizesqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W xsqlite3_mutex_allocsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W ysqlite3_mutex_entersqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���Wzsqlite3_mutex_freesqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W {sqlite3_mutex_leavesqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W|sqlite3_mutex_trysqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W}sqlite3_next_stmtsqlite3.dllsqlite3.dll/    1474551815              0       45        `
+��d���W~sqlite3_opensqlite3.dll
+sqlite3.dll/    1474551815              0       47        `
+��d���Wsqlite3_open16sqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_open_v2sqlite3.dllsqlite3.dll/    1474551815              0       47        `
+��d���W�sqlite3_os_endsqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_os_initsqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_overload_functionsqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_preparesqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_prepare16sqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_prepare16_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_prepare_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_profilesqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%�sqlite3_progress_handlersqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_randomnesssqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_reallocsqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_realloc64sqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_release_memorysqlite3.dll
+sqlite3.dll/    1474551815              0       46        `
+��d���W�sqlite3_resetsqlite3.dllsqlite3.dll/    1474551815              0       61        `
+��d���W)�sqlite3_reset_auto_extensionsqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_result_blobsqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_result_blob64sqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_result_doublesqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_result_errorsqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_result_error16sqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_result_error_codesqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'�sqlite3_result_error_nomemsqlite3.dll
+sqlite3.dll/    1474551815              0       60        `
+��d���W(�sqlite3_result_error_toobigsqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_result_intsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_result_int64sqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_result_nullsqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_result_subtypesqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_result_textsqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_result_text16sqlite3.dllsqlite3.dll/    1474551815              0       56        `
+��d���W$�sqlite3_result_text16besqlite3.dllsqlite3.dll/    1474551815              0       56        `
+��d���W$�sqlite3_result_text16lesqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_result_text64sqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_result_valuesqlite3.dll
+sqlite3.dll/    1474551815              0       56        `
+��d���W$�sqlite3_result_zeroblobsqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_result_zeroblob64sqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_rollback_hooksqlite3.dllsqlite3.dll/    1474551815              0       64        `
+��d���W,�sqlite3_rtree_geometry_callbacksqlite3.dllsqlite3.dll/    1474551815              0       61        `
+��d���W)�sqlite3_rtree_query_callbacksqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_set_authorizersqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_set_auxdatasqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_shutdownsqlite3.dll
+sqlite3.dll/    1474551815              0       46        `
+��d���W�sqlite3_sleepsqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_snprintfsqlite3.dll
+sqlite3.dll/    1474551815              0       56        `
+��d���W$�sqlite3_soft_heap_limitsqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_soft_heap_limit64sqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_sourceidsqlite3.dll
+sqlite3.dll/    1474551815              0       44        `
+��d���W�sqlite3_sqlsqlite3.dllsqlite3.dll/    1474551815              0       47        `
+��d���W�sqlite3_statussqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_status64sqlite3.dll
+sqlite3.dll/    1474551815              0       45        `
+��d���W�sqlite3_stepsqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_stmt_busysqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_stmt_readonlysqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_stmt_statussqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_strglobsqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_stricmpsqlite3.dllsqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_strlikesqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_strnicmpsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_system_errnosqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*�sqlite3_table_column_metadatasqlite3.dllsqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_temp_directorysqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_test_controlsqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_thread_cleanupsqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_threadsafesqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_total_changessqlite3.dllsqlite3.dll/    1474551815              0       46        `
+��d���W�sqlite3_tracesqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_trace_v2sqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_transfer_bindingssqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_update_hooksqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_uri_booleansqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_uri_int64sqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_uri_parametersqlite3.dllsqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_user_datasqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_value_blobsqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_value_bytessqlite3.dllsqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_value_bytes16sqlite3.dllsqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_value_doublesqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_value_dupsqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_value_freesqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_value_intsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_value_int64sqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'�sqlite3_value_numeric_typesqlite3.dll
+sqlite3.dll/    1474551815              0       54        `
+��d���W"�sqlite3_value_subtypesqlite3.dllsqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_value_textsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_value_text16sqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_value_text16besqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_value_text16lesqlite3.dll
+sqlite3.dll/    1474551815              0       51        `
+��d���W�sqlite3_value_typesqlite3.dll
+sqlite3.dll/    1474551815              0       48        `
+��d���W�sqlite3_versionsqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_vfs_findsqlite3.dll
+sqlite3.dll/    1474551815              0       53        `
+��d���W!�sqlite3_vfs_registersqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_vfs_unregistersqlite3.dll
+sqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_vmprintfsqlite3.dll
+sqlite3.dll/    1474551815              0       50        `
+��d���W�sqlite3_vsnprintfsqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_vtab_configsqlite3.dllsqlite3.dll/    1474551815              0       57        `
+��d���W%�sqlite3_vtab_on_conflictsqlite3.dll
+sqlite3.dll/    1474551815              0       59        `
+��d���W'�sqlite3_wal_autocheckpointsqlite3.dll
+sqlite3.dll/    1474551815              0       55        `
+��d���W#�sqlite3_wal_checkpointsqlite3.dll
+sqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_wal_checkpoint_v2sqlite3.dllsqlite3.dll/    1474551815              0       49        `
+��d���W�sqlite3_wal_hooksqlite3.dll
+sqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_win32_is_ntsqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'�sqlite3_win32_mbcs_to_utf8sqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*�sqlite3_win32_mbcs_to_utf8_v2sqlite3.dllsqlite3.dll/    1474551815              0       60        `
+��d���W(�sqlite3_win32_set_directorysqlite3.dllsqlite3.dll/    1474551815              0       52        `
+��d���W �sqlite3_win32_sleepsqlite3.dllsqlite3.dll/    1474551815              0       62        `
+��d���W*�sqlite3_win32_unicode_to_utf8sqlite3.dllsqlite3.dll/    1474551815              0       59        `
+��d���W'�sqlite3_win32_utf8_to_mbcssqlite3.dll
+sqlite3.dll/    1474551815              0       62        `
+��d���W*�sqlite3_win32_utf8_to_mbcs_v2sqlite3.dllsqlite3.dll/    1474551815              0       62        `
+��d���W*�sqlite3_win32_utf8_to_unicodesqlite3.dllsqlite3.dll/    1474551815              0       58        `
+��d���W&�sqlite3_win32_write_debugsqlite3.dll
